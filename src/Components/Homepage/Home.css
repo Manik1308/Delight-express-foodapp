@@ -1,0 +1,46 @@
+.herosection{
+    background-image: url("../../Assest/bg16.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 60vh;
+    padding: 100px;
+}
+.content h1{
+    font-size: 50px;
+    color: #fff;
+    font-style: italic;
+    font-weight:600;
+    padding: 10px 20px;
+}
+.content p{
+    font-size: 20px;
+    color: #fff;
+    width: 500px;
+    padding:10px 20px;
+    line-height: 1.5;
+}
+.btn1 button{
+    background-color: #ffbe33;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    margin-left: 20px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.btn1:hover button{
+    background-color: #ffbe339c;
+}
+
+
+@media (min-width:320px) and (max-width:480px){
+    .herosection{
+        height: inherit;
+        padding: 25px;
+    }
+    .content p {
+        width: 90%;
+    }
+}

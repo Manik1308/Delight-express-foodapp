@@ -1,0 +1,91 @@
+.footer{
+    background-color: #222831;
+    height: 60vh;
+}
+.contactdetails{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 30px;
+    text-align: center;
+}
+.contact{
+    padding: 20px;
+    margin: 10px;
+    color: #fff;
+    line-height: 1.7;
+}
+.feane{
+    padding: 30px;
+    /* margin: 10px; */
+    color: #fff;
+    line-height: 1.4;
+}
+.contact h1{
+    font-style: italic;
+    /* padding-left: 35px; */
+}
+.feane h1{
+    font-style: italic;
+    /* padding-left: 80px; */
+}
+.openingtime h1{
+    font-style: italic;
+    /* padding: 10px 0 10px 35px; */
+}
+.contact ul li, .feane ul li{
+    list-style-type: none;
+    padding: 5px;
+}
+.contact ul li a, .feane ul li a, .openingtime, .footer p a{
+    text-decoration: none;
+    font-size: 18px;
+    color: #fff;
+}
+.contact ul li:hover a, .feane ul li:hover a{
+    color: orangered;
+}
+.feane p{
+    width: 250px;
+}
+.contacticons ul{
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    margin: 10px;
+}
+.openingtime h3{
+    /* padding-left: 100px; */
+    line-height: 1.3;
+}
+.openingtime h4{
+    /* padding-left: 65px; */
+     line-height: 1.3;
+}
+.footer p, .footer p a{
+    text-align: center;
+    color: #fff;
+    line-height: 1.5;
+}
+
+@media (min-width:320px) and (max-width:480px){
+    .contactdetails {
+        display: block;
+    }
+    .footer{
+       height: inherit;
+       /* text-align: center; */
+    }
+    .contact {
+        padding: 0px;
+        margin: 0px;
+    }
+    .feane {
+        padding: 20px 0px;
+        margin: 0px;
+    }
+    .openingtime h1 {
+        padding: 10px 0 10px 20px;
+    }
+}
+
